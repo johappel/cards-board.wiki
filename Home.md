@@ -19,12 +19,12 @@ Alle Dateien sind in Markdown-Format verfasst und können leicht erweitert werde
 - [[AI-Supported Endpoints|AI‐SUPPORTED‐ENDPOINTS.md]]: Detaillierte Dokumentation der AI-unterstützten HTTP-Endpoints und WebSocket-Response-Formate.
 
 ### 4. Implementierungsstatus und Features
-- [[Board Summary Implementation|BOARD-SUMMARY-IMPLEMENTATION.md]]: Implementierung der Board-Summary-Funktion mit WebSocket-Integration.
-- [[Firefox Button Fix|FIREFOX-BUTTON-FIX-STATUS.md]]: Status und Fixes für den Firefox-Button.
-- [[Kommentare & URLs Implementation|IMPLEMENTATION-COMMENTS-URLS.md]]: Implementierung von Kommentaren und URLs in Karten.
-- [[Labels Implementation|LABELS-IMPLEMENTATION.md]]: Implementierung der Labels-Funktionalität für Karten.
-- [[Quill Save-Only Implementation|QUILL-SAVE-ONLY-IMPLEMENTATION.md]]: Implementierung des Save-Only-Modus für den Quill-Editor.
-- [[Summary Implementation Status|SUMMARY-IMPLEMENTATION-STATUS.md]]: Status der Board-Summary-Implementierung.
+- [[Board Summary Implementation|BOARD‐SUMMARY‐IMPLEMENTATION.md]]: Implementierung der Board-Summary-Funktion mit WebSocket-Integration.
+- [[Firefox Button Fix|FIREFOX‐BUTTON‐FIX‐STATUS.md]]: Status und Fixes für den Firefox-Button.
+- [[Kommentare & URLs Implementation|IMPLEMENTATION‐COMMENTS‐URLS.md]]: Implementierung von Kommentaren und URLs in Karten.
+- [[Labels Implementation|LABELS‐IMPLEMENTATION.md]]: Implementierung der Labels-Funktionalität für Karten.
+- [[Quill Save-Only Implementation|QUILL‐SAVE‐ONLY‐IMPLEMENTATION.md]]: Implementierung des Save-Only-Modus für den Quill-Editor.
+- [[Summary Implementation Status|SUMMARY‐IMPLEMENTATION‐STATUS.md]]: Status der Board-Summary-Implementierung.
 
 ### 5. Nostr-Integration
 - [[Nostr Integration|NOSTR-INTEGRATION.md]]: Überblick über die Nostr-Integration für das Teilen von Boards.
