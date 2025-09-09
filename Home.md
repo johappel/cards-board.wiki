@@ -27,8 +27,8 @@ Alle Dateien sind in Markdown-Format verfasst und können leicht erweitert werde
 - [[Summary Implementation Status|SUMMARY‐IMPLEMENTATION‐STATUS.md]]: Status der Board-Summary-Implementierung.
 
 ### 5. Nostr-Integration
-- [[Nostr Integration|NOSTR-INTEGRATION.md]]: Überblick über die Nostr-Integration für das Teilen von Boards.
-- [[Nostr Implementation Complete|NOSTR-IMPLEMENTATION-COMPLETE.md]]: Vollständige Implementierung und Status der Nostr-Funktionen.
+- [[Nostr Integration|NOSTR‐INTEGRATION.md]]: Überblick über die Nostr-Integration für das Teilen von Boards.
+- [[Nostr Implementation Complete|NOSTR‐IMPLEMENTATION‐COMPLETE.md]]: Vollständige Implementierung und Status der Nostr-Funktionen.
 
 ### 6. Entwickler-Ressourcen
 - [[Agents|AGENTS.md]]: Wichtige Formate, Bezeichner, Strukturen und Regeln für die Weiterarbeit am Code.
