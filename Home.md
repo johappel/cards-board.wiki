@@ -16,7 +16,7 @@ Alle Dateien sind in Markdown-Format verfasst und können leicht erweitert werde
 - [[Codebase-Analyse|analyse.md]]: Analyse der Codebase, Struktur und Kernkomponenten.
 
 ### 3. AI-Integration und Endpoints
-- [[AI-Supported Endpoints|AI-SUPPORTED-ENDPOINTS.md]]: Detaillierte Dokumentation der AI-unterstützten HTTP-Endpoints und WebSocket-Response-Formate.
+- [[AI-Supported Endpoints|AI‐SUPPORTED‐ENDPOINTS.md]]: Detaillierte Dokumentation der AI-unterstützten HTTP-Endpoints und WebSocket-Response-Formate.
 
 ### 4. Implementierungsstatus und Features
 - [[Board Summary Implementation|BOARD-SUMMARY-IMPLEMENTATION.md]]: Implementierung der Board-Summary-Funktion mit WebSocket-Integration.
